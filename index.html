@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Agriculture Monitoring</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🌱 SMART AGRICULTURE</h1>
+    <p>ESP32 IoT Monitoring Dashboard</p>
+</header>
+
+<section class="dashboard">
+
+    <div class="card">
+        <h2>🌿 Soil Moisture</h2>
+        <p id="soil" class="value">Loading...</p>
+    </div>
+
+    <div class="card">
+        <h2>💧 Water Distance</h2>
+        <p id="distance" class="value">Loading...</p>
+    </div>
+
+    <div class="card">
+        <h2>🌡 Temperature</h2>
+        <p id="temperature" class="value">Loading...</p>
+    </div>
+
+    <div class="card">
+        <h2>💦 Humidity</h2>
+        <p id="humidity" class="value">Loading...</p>
+    </div>
+
+</section>
+
+<section class="time-card">
+    <h2>📅 DATE & TIME</h2>
+    <p id="datetime">Loading...</p>
+</section>
+
+<section class="status">
+    <p id="connection">Connecting to ThingSpeak...</p>
+    <p>Auto refresh: Every 20 seconds</p>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
